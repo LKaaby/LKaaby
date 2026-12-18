@@ -1,6 +1,6 @@
 ## Hi, I'm Amir Kaabi (LKaaby)👋
 
-I’m a 3rd‑year Computer Science student at ISI Ariana, passionate about **software engineering**, **cybersecurity**, and exploring how systems work — whether by building, securing, or breaking them.  
+I’m a Comp-SCI grad & Masters Student currently at ISI Ariana, passionate about **software engineering**, **cybersecurity**, and exploring how systems work — whether by building, securing, or breaking them.  
 
 - I’m currently working on building secure, scalable web applications and exploring cutting‑edge security tooling.
 - I’m always learning from low‑level security challenges to full‑stack development with modern web stacks.  
